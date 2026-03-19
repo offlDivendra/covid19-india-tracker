@@ -1,0 +1,107 @@
+.outerDiv {
+  width: 100%;
+  height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.div1 {
+  margin-top: 10px;
+  width: 100%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.div1 p {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.confirmed {
+  color: #f14f5d;
+  margin-left: 29px;
+  margin-right: 120px;
+}
+
+.active {
+  color: #4e8eec;
+  margin-right: 110px;
+}
+
+.recovered {
+  color: #13e768;
+  margin-right: 120px;
+}
+
+.deceased {
+  color: #9a9c9e;
+}
+
+.div2 {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+}
+.div2 p {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+.num1 {
+  color: #fd7b86;
+  margin-left: 45px;
+  margin-right: 145px;
+}
+
+.num2{
+  color: #81b4fe;
+  margin-right: 135px;
+}
+
+.num3 {
+  color: #75d39b;
+  margin-right: 168px;
+}
+
+.num4 {
+  color: #babfc4;
+}
+
+
+.div3 {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.div3 p {
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.count1 {
+  color: #fd252c;
+  margin-left: 42px;
+  margin-right: 128px;
+}
+
+.count2{
+  color: #056eff;
+  margin-right: 120px;
+}
+
+.count3 {
+  color: #31b74f;
+  margin-right: 150px;
+}
+
+.count4 {
+  color: #6d767f;
+}
+

@@ -1,0 +1,20 @@
+.Leftpagediv{
+    width: 96.5%;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 25px;
+}
+.leftpageh1{
+    color: #343a42;
+    font-size: 25px;
+    font-weight: 700;
+
+}
+.leftpagep{
+    color: #858a8d;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.20px;
+}

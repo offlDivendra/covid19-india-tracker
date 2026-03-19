@@ -1,0 +1,21 @@
+.Leftdiv {
+  width: 60%;
+  height: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 25px;
+}
+.lefth1 {
+  color: #343a42;
+  font-weight: 600;
+
+  font-size: 25px;
+}
+.leftp {
+  color: #858a8d;
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 0.2px;
+}

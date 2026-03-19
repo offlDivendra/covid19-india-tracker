@@ -1,0 +1,311 @@
+.div1 {
+  width: 100%;
+  height: 90px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.box1 {
+  width: 132px;
+  height: 75px;
+  background-color: #ffdfe1;
+  margin-left: 25px;
+  display: flex;
+  flex-direction: column;
+}
+.divTITle {
+  color: #fd3e32;
+  font-size: 13px;
+  margin-top: 15px;
+  margin-left: 5px;
+
+  font-weight: 700;
+}
+.divNum {
+  margin-left: 5px;
+  color: #fd3e32;
+  font-size: 25px;
+  font-weight: 700;
+}
+.box2 {
+  width: 132px;
+  height: 75px;
+  background-color: #eff6ff;
+}
+.divTITle2 {
+  color: #0a6eff;
+  font-size: 13px;
+  margin-top: 15px;
+  margin-left: 5px;
+
+  font-weight: 700;
+}
+.divNum2 {
+  margin-left: 5px;
+  color: #0a6eff;
+  font-size: 25px;
+  font-weight: 700;
+}
+.box3 {
+  width: 132px;
+  height: 75px;
+  background-color: #dff5e6;
+}
+.divTITle3 {
+  color: #18b146;
+  font-size: 13px;
+  margin-top: 15px;
+  margin-left: 5px;
+
+  font-weight: 700;
+}
+.divNum3 {
+  margin-left: 5px;
+  color: #18b146;
+  font-size: 25px;
+  font-weight: 700;
+}
+.box4 {
+  width: 132px;
+  height: 75px;
+  background-color: #f6f7f7;
+}
+.divTITle4 {
+  color: #6d767f;
+  font-size: 13px;
+  margin-top: 15px;
+  margin-left: 5px;
+
+  font-weight: 700;
+}
+.divNum4 {
+  margin-left: 5px;
+  color: #6d767f;
+  font-size: 25px;
+  font-weight: 700;
+}
+.div2 {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  gap: 10px;
+  flex-direction: row;
+}
+.nameOFStates {
+  width: 450px;
+  height: inherit;
+  font-size: 25px;
+  font-weight: 600;
+  padding-left: 26px;
+  display: flex;
+  align-items: end;
+  color: #f81315;
+}
+.updatedStatesList {
+  width: 250px;
+  height: inherit;
+  font-size: 13px;
+  justify-content: right;
+  font-weight: 600;
+  padding-left: 30px;
+  display: flex;
+  align-items: end;
+  flex-direction: column;
+  padding-right: 60px;
+  color: #40bd46;
+}
+.span1 {
+  font-size: 17px;
+  font-weight: 600;
+}
+.div3 {
+  width: 100%;
+  height: 545px;
+  display: flex;
+  justify-content: center;
+}
+
+.Mapcotainer {
+  width: 800px;
+  height: 545px;
+  padding-top: 11.6px;
+
+  padding-left: 100px;
+  position: fixed;
+}
+.Mapcotainer path {
+  stroke: #dab3af;
+  stroke-width: 1.5;
+  outline: none;
+}
+.defaultState {
+  fill: #fdecec;
+}
+
+.maharashtra {
+  fill: #dc2626;
+}
+.karnataka {
+  fill: #f05252;
+}
+
+.telangana {
+  fill: #f98080;
+}
+.andhraPradesh {
+  fill: #f8b4b4;
+}
+
+.tamilNadu {
+  fill: #fbd5d5;
+}
+.gujarat {
+  fill: #dc2626;
+}
+.rajasthan {
+  fill: #f05252;
+}
+.delhi {
+  fill: #f98080;
+}
+.madhyaPradesh {
+  fill: #f8b4b4;
+}
+
+.uttarPradesh {
+  fill: #fbd5d5;
+}
+.westBengal {
+  fill: #fdecec;
+}
+.punjab {
+  fill: #dc2626;
+}
+.haryana {
+  fill: #f05252;
+}
+
+.kerala {
+  fill: #f98080;
+}
+.odisha {
+  fill: #f8b4b4;
+}
+.jharkhand {
+  fill: #fbd5d5;
+}
+.bihar {
+  fill: #fdecec;
+}
+.assam {
+  fill: #dc2626;
+}
+.uttarakhand {
+  fill: #f05252;
+}
+.himachalPradesh {
+  fill: #f98080;
+}
+.jammuAndKashmir {
+  fill: #f8b4b4;
+}
+.chhattisgarh {
+  fill: #fbd5d5;
+}
+
+.arunachalPradesh {
+  fill: #fdecec;
+}
+.manipur {
+  fill: #dc2626;
+}
+.meghalaya {
+  fill: #f05252;
+}
+.mizoram {
+  fill: #f98080;
+}
+.nagaland {
+  fill: #f8b4b4;
+}
+.sikkim {
+  fill: #fbd5d5;
+}
+.tripura {
+  fill: #fdecec;
+}
+.ladakh {
+  fill: #dc2626;
+}
+
+.andamanAndNicobar {
+  fill: #f05252;
+}
+.chandigarh {
+  fill: #f98080;
+}
+.dadraAndNagar {
+  fill: #f8b4b4;
+}
+.lakshadweep {
+  fill: #fbd5d5;
+}
+.puducherry {
+  fill: #fdecec;
+}
+
+.legend {
+  position: fixed;
+  bottom: 30px;
+  left: 770px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.legendTitle {
+  font-size: 12px;
+  font-weight: 700;
+  width: 80px;
+  color: #6b7280;
+  margin-bottom: 5px;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #808086;
+  font-weight: 600;
+}
+
+.c1,
+.c2,
+.c3,
+.c4,
+.c5,
+.c6 {
+  width: 30px;
+  height: 10px;
+}
+
+.c1 {
+  background: #fdecec;
+}
+.c2 {
+  background: #fbd5d5;
+}
+.c3 {
+  background: #f8b4b4;
+}
+.c4 {
+  background: #f98080;
+}
+.c5 {
+  background: #f05252;
+}
+.c6 {
+  background: #dc2626;
+}
